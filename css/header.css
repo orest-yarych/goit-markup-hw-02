@@ -1,0 +1,22 @@
+.header-logo {
+  color: var(--navy-blue);
+}
+
+.header-nav-link {
+  font-weight: 500;
+  color: var(--navy-blue);
+}
+
+.header-nav-link:hover,
+.header-nav-link:active {
+  color: var(--ocean);
+}
+
+.header-address-link {
+  color: var(--late);
+}
+
+header-address-link:hover,
+header-address-link:active {
+  color: var(--ocean);
+}

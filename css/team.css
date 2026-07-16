@@ -1,0 +1,11 @@
+.team {
+  background: var(--cloud);
+}
+
+.team-item {
+  background: var(--white);
+}
+
+.team-item-text {
+  text-align: center;
+}

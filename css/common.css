@@ -1,0 +1,79 @@
+:root {
+  --iris: #4d5ae5;
+  --ocean: #404bbf;
+  --navy-blue: #2e2f42;
+  --green: #31d0aa;
+  --slate: #434455;
+  --light-slate: #8e8f99;
+  --cornflower: #e7e9fc;
+  --cloud: #f4f4fd;
+  --navy-blue-modal: rgba(46, 47, 66, 0.4);
+  --grey: rgba(46, 47, 66, 0.7);
+  --white: #fff;
+  --dairy: #fcfcfc;
+}
+
+:root {
+  --font-family: 'Roboto', Arial, sans-serif;
+  --second-family: 'Raleway', Arial, sans-serif;
+}
+
+body {
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  color: var(--slate);
+}
+
+h1 {
+  font-weight: 700;
+  font-size: 56px;
+
+  line-height: 1.07143;
+  text-align: center;
+  color: var(--white);
+}
+
+h2 {
+  font-weight: 700;
+  font-size: 36px;
+
+  line-height: 1.11111;
+  text-align: center;
+  color: var(--navy-blue);
+}
+
+h3 {
+  font-weight: 500;
+  font-size: 20px;
+
+  line-height: 1.2;
+  text-align: center;
+  color: var(--navy-blue);
+}
+
+ul {
+  list-style-type: none;
+}
+
+.logo {
+  font-family: var(--second-family);
+
+  font-weight: 700;
+  font-size: 18px;
+
+  line-height: 1.33333;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.logo span {
+  color: var(--iris);
+}
+
+a {
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+}
