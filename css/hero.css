@@ -7,5 +7,10 @@
   letter-spacing: 0.04em;
   color: var(--white);
 
-  background: var(--iris);
+  background-color: var(--iris);
+}
+
+.hero-button:hover,
+.hero-button:focus {
+  background-color: var(--ocean);
 }
